@@ -1,4 +1,4 @@
 interface:
   display_name: "collaib"
   short_description: "Compare real options and combine your favourite parts"
-  default_prompt: "Use $collaib to compare three approaches to the next consequential decision, then let me choose or mix parts before you build."
+  default_prompt: "Use $collaib to apply established conventions and bring me only consequential open choices, with trade-offs and a recommendation."

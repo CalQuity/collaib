@@ -1,18 +1,24 @@
 ---
 name: collaib
-description: Give the user control over consequential choices during a coding task. Use when asked for collaib, multiple interpretations, mixing options, or explicit review of design or technical decisions. Skip routine fixes, already decided choices and simple requests for advice.
+description: Compare unresolved choices about UX, backend contracts, architecture or agent capabilities during coding. Use for Collaib requests, comparing or mixing alternatives, or when a feature or bug fix reveals a consequential product decision. Skip routine changes with clear expected behaviour and simple advice.
 ---
 
 # collaib
 
 Use the current Codex conversation as the agent. Run the comparison board locally. No second model, service account or API key is needed.
 
-## Decide when to stop
+## Decide whether to interrupt
 
-- Read the brief and project conventions. Honour the areas the user wants to own, already settled choices, time budget and any approval limits. Keep working with relevant design, planning, implementation or testing skills.
-- Pause just before a consequential fork. Good candidates change an observable user experience, data ownership, cost, durability, failure behaviour, migration burden or a hard-to-reverse contract. Resolve ordinary implementation details yourself. If there is only one sound path, explain why and proceed within scope.
-- Batch related choices. Continue independent work while waiting. Do not block on invented choices, choose on silence, or implement every branch in production.
-- Give three or four genuinely different, feasible interpretations of the same brief, unless the user requests fewer or only two are viable. Hold the problem, sample input and constraints constant. Name a concrete advantage and cost for each. Offer a recommendation in chat when useful.
+1. Before asking, check the request, prior decisions in this task, applicable project instructions and relevant available skills. Inspect the nearest comparable implementation, tests or contract. Reuse the established stack, design language, copy conventions and backend patterns. Check that a precedent applies to this surface or service. Current explicit requirements take priority over inferred preferences. Missing context alone is no reason for a questionnaire.
+2. Identify what would change depending on the answer. Proceed without a board for settled choices, minor reversible details, delegated decisions within scope or a single sound path. If a missing fact blocks work, ask for just that fact. Recheck as you discover constraints during implementation or debugging.
+3. Ask when multiple credible paths remain and the answer materially affects the user's workflow, product scope, data handling, cost, failure behaviour or a hard-to-reverse contract. Frame the question around the outcome. State what is already fixed, recommend a path based on evidence, and give a concrete benefit and cost for each option.
+4. Show the smallest set that covers the real trade-offs (2–4 per board). Keep the input and constraints constant. Batch related decisions, leave settled details out and continue independent work. Wait for the choice before committing to a branch. Silence grants no permission.
+
+## Recognise the decision
+
+- **Interaction.** A known design system can settle typography and colours while leaving mobile selection open. If comparable pickers already solve the same task, reuse them. Otherwise show the same open picker, items and viewport. An anchored menu keeps the form visible but leaves fewer rows. A full-screen searchable picker gives long lists room but hides the form until dismissal. Ask which matters for this task. Choose spacing and animation yourself.
+- **Agent scope.** Check the supported tasks, instructions, tools and failing example before treating a bad answer as a missing feature. Restore promised behaviour directly. For an explicit exclusion, enforce it and explain the limit to the end user. A tool outage is a temporary failure. An absent tool alone does not establish policy.
+- **Unsettled scope.** Suppose a tracking agent gets “Can you reschedule my delivery?” and invents a confirmation. Separate preventing false success from deciding whether to support rescheduling. Compare adding a verified scheduling action (self-service, but requires permissions, confirmation and failure handling) with keeping tracking only (less operational risk, but users must reschedule elsewhere). Show the proposed reply for each, including what happens if scheduling fails. Keep capability and reply together as one part. Never imply an action succeeded without evidence. A preference for expansion does not authorise live actions.
 
 ## Build the smallest useful evidence
 
