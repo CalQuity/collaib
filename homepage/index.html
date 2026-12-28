@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>collaib · A decision tool for Codex</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#fff7e9;color:#29211d;font:17px/1.5 Arial,Helvetica,sans-serif}
+body,h1,h2,h3,p,figure{margin:0}main,nav,footer{max-width:1410px;margin:auto;padding:0 6%}
+a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer}a:hover{text-decoration:underline;text-underline-offset:5px}
+:focus-visible{outline:3px solid #cb490e;outline-offset:4px}
+nav,footer,.row,.logo,.actions{display:flex;align-items:center}nav{gap:36px;height:94px;font-size:16px;position:relative}
+nav:after{content:"";position:absolute;bottom:0;height:1px;background:#36261b42;left:6%;right:6%}
+.logo{font-weight:800;font-size:34px;letter-spacing:-2px;line-height:1;margin-right:auto;gap:10px}
+.logo i{display:block;transform:skew(-17deg);width:25px;height:25px;background:linear-gradient(90deg,#29211d 24%,transparent 24% 38%,#29211d 38% 62%,transparent 62% 76%,#29211d 76%)}
+.hero{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;padding:26px 0 34px;min-height:min(80vh,850px)}
+h1,h2{font:normal clamp(76px,9.4vw,137px)/.92 Georgia,'Times New Roman',serif;letter-spacing:-.068em}
+.hero p{font-size:clamp(20px,2vw,29px);max-width:22em;margin:28px 0 36px;letter-spacing:-.034em;line-height:1.3;text-wrap:balance}
+.cta{display:inline-flex;gap:23px;align-items:center;border-radius:50px;padding:17px 26px;background:#2b231f;color:#fff8eb;font-size:18px;font-weight:550;border:none;transition:transform .18s}
+.cta:hover{transform:translateY(-2px);background:#49362d;text-decoration:none}.hero figure svg{display:block;width:100%;height:auto;max-height:75vh}
+section+section,footer{border-top:1px solid #36261b42;padding-top:48px;padding-bottom:55px}h2{font-size:clamp(44px,5vw,74px);letter-spacing:-.055em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:45px;gap:6%}
+.steps span{font:600 14px monospace;color:#a6380e;letter-spacing:.1em}h3{font-size:23px;margin:12px 0 6px;letter-spacing:-.045em}.steps p{color:#594d45}
+button{border:0;background:none}.row,footer{justify-content:space-between;gap:20px;flex-wrap:wrap}.actions{gap:14px}
+.actions button{font-size:15px;border-radius:24px;padding:9px 15px;border:1px solid #cdc1b0}
+.actions button[aria-pressed=true]{background:#ff794a;border-color:#29211d}
+.sample{border-radius:17px;background:#f6eada;margin:34px 0 0;padding:27px 30px;display:flex;gap:30px;align-items:center;justify-content:space-between}
+#example{font:18px/1.65 ui-monospace,Menlo,monospace;max-width:70ch;white-space:pre-wrap;overflow-wrap:anywhere}#copy{flex:none;font-size:16px}
+footer{padding:24px 6% 34px;font-size:14px}footer .logo{font-size:25px}
+@media(max-width:850px){nav{gap:20px}.hero{min-height:0}h1{font-size:9.5vw}.hero p{font-size:19px}.steps{gap:24px}.sample{flex-direction:column;align-items:start}}
+@media(max-width:630px){nav{height:74px;gap:15px;font-size:14px}nav .logo{font-size:26px}nav .logo i{width:18px;height:20px}nav a:last-child{display:none}.hero,.steps{grid-template-columns:1fr}.hero{padding:42px 0 22px}h1{font-size:18vw}.hero figure{max-width:350px;width:88%;margin:4px auto 0}.hero p{margin:20px 0 26px}.steps{margin-top:25px;gap:28px}.sample{padding:21px}#example{font-size:15px}.cta{padding:14px 21px;font-size:16px}.actions{gap:6px}.actions button{font-size:14px;padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#home" aria-label="collaib home"><i></i>collaib</a><a href="#how">How it works</a><a href="#examples">Examples</a><a href="#examples">Try in Codex ↗</a></nav>
+<main>
+<section id="home" class="hero"><div><h1>AI builds.<br>You decide.</h1><p>Stay in control of the choices that shape your software.</p><a class="cta" href="#how">See how it works <span aria-hidden="true">↗</span></a></div><figure aria-label="An exploded sketch of three interface layers and a cursor"><svg width="100%" height="100%" viewBox="0 0 420 470" xmlns="http://www.w3.org/2000/svg"><g stroke="#2b2521" stroke-width="3.4" stroke-linejoin="round" transform="translate(13 27)"><g transform="translate(0 182)"><path d="M22 98 223 19 372 107 164 195 22 109Z" fill="#271f1d"/><path d="M22 98 223 12 372 98 164 185Z" fill="#211e19"/></g><g transform="translate(0 108)"><path d="M22 98 223 19 372 107 164 195 22 109Z" fill="#271f1d"/><path d="M22 98 223 12 372 98 164 185Z" fill="#fff6df"/></g><g transform="translate(0 34)"><path d="M22 98 223 19 372 107 164 195 22 109Z" fill="#271f1d"/><path d="M22 98 223 12 372 98 164 185Z" fill="#fc7043"/><g transform="matrix(.81 -.34 .76 .46 46 99)" fill="#fff8e7"><rect x="0" y="0" width="211" height="137" rx="9"/><path d="M0 24H211"/><circle cx="15" cy="12" r="4"/><circle cx="30" cy="12" r="4"/><path d="M20 46H104 M20 59H84 M20 71H91"/><rect x="20" y="91" width="60" height="22" rx="5" fill="#29231f"/><path d="M114 45h77v66h-77Z" fill="#ff7850"/><circle cx="153" cy="78" r="22" fill="#fff7e4"/></g></g><path d="M66 145V274 M324 137V278M166 217V306" stroke-dasharray="7 9" fill="none"/><g transform="translate(224 234) rotate(-12)"><path d="M0 0 80 56 44 62 27 95Z" fill="#18191b" stroke-width="12"/><path d="M-3 -7 77 49 41 55 24 88Z" fill="white"/></g><path d="M60 10l6 21 19 6-19 5-6 20-5-20-19-5 19-6ZM348 280l7 24 22 7-22 6-7 26-7-26-21-6 21-7Z" fill="#ff754a"/></g></svg></figure></section>
+<section id="how"><h2>How it works</h2>
+<div class="steps">
+<div><span>01</span><h3>Name the decisions you want.</h3><p>Give Codex the brief and tell it where you want a say. Leave the routine work to the agent.</p></div>
+<div><span>02</span><h3>Compare the same task.</h3><p>See how three designs look, or how three services handle the same failure. Each option includes a trade-off.</p></div>
+<div><span>03</span><h3>Keep the best parts.</h3><p>Pick a direction, mix details and leave a note. Ask for another round or confirm what Codex should build.</p></div>
+</div></section>
+<section id="examples"><div class="row"><h2>Try it in Codex</h2>
+<div class="actions" role="group" aria-label="Example prompt"><button aria-pressed="true">Frontend</button><button aria-pressed="false">Backend</button><button aria-pressed="false">Full stack</button></div></div>
+<div class="sample"><p id="example" aria-live="polite"></p><button class="cta" id="copy">Copy prompt</button></div>
+</section></main>
+<footer><span class="logo">collaib</span><a href="#home">Back to top ↑</a></footer>
+<script>
+const prompts=[
+'$collaib Redesign our onboarding. Show me three ways to get someone to their first project. Let me mix the layout, copy and first action before implementing.',
+'$collaib Add CSV exports. Compare three ways to handle a user closing the tab during a long export. Show what happens when they return and let me choose before coding.',
+'$collaib Build team invitations. I want control over the invitation screen, access rules and what happens when a link expires. Handle routine implementation decisions yourself.'
+];
+const buttons=document.querySelectorAll('.actions button'),example=document.querySelector('#example'),copy=document.querySelector('#copy');
+function selectPrompt(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));example.textContent=prompts[i];copy.textContent='Copy prompt'}
+buttons.forEach((b,i)=>b.onclick=()=>selectPrompt(i));selectPrompt(0);
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(example.textContent);copy.textContent='Copied ✓'}catch{const range=document.createRange();range.selectNodeContents(example);const s=getSelection();s.removeAllRanges();s.addRange(range);copy.textContent='Text selected'}}
+</script>
+</body></html>

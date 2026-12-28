@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>collaib · Review</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path fill="#262333" d="M8 2h7l-8 26H0zM27 2h7l-8 26h-7z"/><path fill="#6547ed" d="M17.5 2h7l-8 26h-7z"/></svg>collaib</div>
+<nav id="tabs" aria-label="Decisions"></nav>
+<div class="meta"><span id="online" role="status">Connecting</span><select id="history" aria-label="View round"></select></div>
+</div></header>
+<main class="wrap">
+<section class="intro">
+<div><h1 id="title">Loading choices…</h1><p id="context"></p></div>
+<button id="reset" class="quiet">Clear picks</button>
+</section>
+<div id="overview" role="group" aria-label="Inspect an option"></div>
+<section id="cards" aria-label="Options"></section>
+<div id="hint"></div>
+</main>
+<footer><div class="wrap tray" id="tray"></div></footer>
+<dialog id="modal" aria-labelledby="modalTitle">
+<div class="modal-top"><h2 id="modalTitle"></h2><button id="close" class="icon" aria-label="Close"></button></div>
+<div id="body"></div><div id="actions"></div>
+</dialog>
+<div id="notice" role="status"></div>
+</body></html>
